@@ -8,7 +8,8 @@ export enum CampaignStatus {
   scheduled = 'scheduled',
   processing = 'processing',
   completed = 'completed',
-  failed = 'failed'
+  failed = 'failed',
+  canceled = 'canceled'
 }
 
 export enum CampaignChannel {

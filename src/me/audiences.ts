@@ -49,14 +49,14 @@ export default class Audiences extends ApiModule {
    * @requires TenantID - Set Workspace ID with {@link ApiClient.setTenantID}
    */
   archive(id:number): Promise<Audience> {
-    return this._call('patch',`/me/audiences/${id}/archive`)
+    return this._call('post',`/me/audiences/${id}/archive`)
   }
 
   /**
    * @requires TenantID - Set Workspace ID with {@link ApiClient.setTenantID}
    */
   archiveMany(ids:number[]): Promise<BulkResponse> {
-    return this._call('patch',`/me/audiences/archive`,{ ids })
+    return this._call('post',`/me/audiences/archive`,{ ids })
   }
 
   /**
@@ -77,14 +77,14 @@ export default class Audiences extends ApiModule {
    * @requires TenantID - Set Workspace ID with {@link ApiClient.setTenantID}
    */
   restore(id:number): Promise<Audience> {
-    return this._call('patch',`/me/audiences/${id}/restore`)
+    return this._call('post',`/me/audiences/${id}/restore`)
   }
 
   /**
    * @requires TenantID - Set Workspace ID with {@link ApiClient.setTenantID}
    */
   restoreMany(ids:number[]): Promise<BulkResponse> {
-    return this._call('patch',`/me/audiences/restore`,{ ids })
+    return this._call('post',`/me/audiences/restore`,{ ids })
   }
 
   /**

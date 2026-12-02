@@ -18,6 +18,9 @@ export default class Campaigns extends ApiModule implements RestApiModuleI, Grap
   remove(id: number): Promise<Campaign> {
     return this._call('delete', `/campaigns/${id}`);
   }
+  cancel(id: number): Promise<Campaign> {
+    return this._call('post', `/campaigns/${id}/cancel`);
+  }
   findAllEvents(id: number): Promise<CampaignEvent[]> {
     return this._call('get', `/campaigns/${id}/events`);
   }

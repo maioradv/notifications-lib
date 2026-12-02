@@ -35,7 +35,14 @@ export default class Campaigns extends ApiModule {
    * @requires TenantID - Set Workspace ID with {@link ApiClient.setTenantID}
    */
   archive(id:number): Promise<Campaign> {
-    return this._call('patch',`/me/campaigns/${id}/archive`)
+    return this._call('post',`/me/campaigns/${id}/archive`)
+  }
+
+  /**
+   * @requires TenantID - Set Workspace ID with {@link ApiClient.setTenantID}
+   */
+  cancel(id:number): Promise<Campaign> {
+    return this._call('post',`/me/campaigns/${id}/cancel`)
   }
 
   /**
