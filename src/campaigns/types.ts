@@ -20,7 +20,11 @@ export type CampaignOptions = {
   /**
    * Daily message limit for whatsapp only
    */
-  dailyLimit?:number
+  dailyLimit?:number,
+  /**
+   * Slowly reach to daily limit for whatsapp only
+   */
+  coldStart?:boolean
 }
 
 export type Campaign = {
